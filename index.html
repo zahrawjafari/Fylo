@@ -1,34 +1,66 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="./output.css" rel="stylesheet">
-    <title>Document</title>
+  <link href="./output.css" rel="stylesheet">
+    <title>Fylo Data Storage</title>
 </head>
-<body class="bg-[#0c122c]">
-    <div>
-<img src="image/bg-desktop.png" alt="bg" class="w-[1540px] h-[420px] mt-69">
-</div>
-<section class="flex justify-center items-center bg-[#1d2c67] flex w-[233px] h-[140px] rounded-[8px 4.2em 8px 8px;] ">
-    <div class="w-[33.6px] h-[33.6px]">
-<img src="image/logo.svg" alt="fylo" class="w-[16px] h-[16px]">
-</div>
-<div class="w-[33.6px] h-[33.6px]">
-<img src="image/icon-document.svg" alt="file" class="w-[16px] h-[16px]">
-</div>
-<div class="w-[33.6px] h-[33.6px]">
-<img src="image/icon-folder.svg" alt="folder" class="w-[16px] h-[16px]">
-</div>
-<div class="w-[33.6px] h-[33.6px]">
-<img src="image/icon-upload.svg" alt="upload" class="w-[16px] h-[16px]">
-</div>
-</section>
-<section class="justify-center items-center w-[#345px] h-[99px] bg-[#1d2c67] ">
-<p>You’ve used 815 GB of your storage
-</p>
+<body class="bg-[#0c122c] min-h-screen relative overflow-hidden">
+    <div class="absolute bottom-0 left-0 w-full h-[420px] z-0">
+        <img src="image/bg-desktop.png"
+             alt="background"
+             class="w-full h-full object-fill">
+    </div>
+    <main class="relative z-10 min-h-screen flex justify-center items-center gap-[30px] px-5">
+        <section class="bg-[#1d2c67] w-[350px] h-[200px]
+                        rounded-tl-[10px] rounded-tr-[100px]
+                        rounded-bl-[10px] rounded-br-[10px]
+                        p-10 flex flex-col justify-center gap-8 shrink-0">
+            <div>
+                <img src="image/logo.svg" alt="fylo" class="w-[135px]">
+            </div>
+            <div class="flex items-center gap-4">
+                <div class="w-12 h-12 bg-[#0c122c] rounded-lg flex items-center justify-center">
+                    <img src="image/icon-document.svg" alt="document">
+                </div>
+                <div class="w-12 h-12 bg-[#0c122c] rounded-lg flex items-center justify-center">
+                    <img src="image/icon-folder.svg" alt="folder">
+                </div>
+                <div class="w-12 h-12 bg-[#0c122c] rounded-lg flex items-center justify-center">
+                    <img src="image/icon-upload.svg" alt="upload">
+                </div>
 
+            </div>
+        </section>
+        <section class="relative bg-[#1d2c67] w-[540px] h-[154px]
+                        rounded-[10px] p-10 mt-11 shrink-0">
+پ
+            <p class="text-[#dddeea] text-sm mb-4">
+                You've used <span class="font-bold text-white">815 GB</span> of your storage
+            </p>
+            <div class="w-full h-5 bg-[#151e49] rounded-full p-[3px]">
 
-</section>
+                <div class="w-[81.5%] h-full rounded-full
+                            bg-gradient-to-r from-[#ffa399] to-[#ff4d97] relative">
+                    <div class="absolute right-0 top-0 w-3 h-3 bg-white rounded-full"></div>
+                </div>
+            </div>
+            <div class="flex justify-between text-white text-xs font-bold mt-2">
+                <span>0 GB</span>
+                <span>1000 GB</span>
+            </div>
+            <div class="absolute -top-10 right-10 bg-white
+                        rounded-lg px-6 py-3 flex items-center gap-2
+                        after:content-[''] after:absolute after:-bottom-4
+                        after:right-0 after:border-l-[20px]
+                        after:border-l-transparent after:border-t-[20px]
+                        after:border-t-white">
+                <span class="text-[#0c122c] text-4xl font-bold">185</span>
+                <span class="text-gray-400 text-xs font-bold">GB LEFT</span>
+            </div>
+        </section>
+    </main>
 </body>
 </html>
